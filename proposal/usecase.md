@@ -56,6 +56,7 @@ flowchart LR
 
   A3 --- UC8
   A3 --- UC9 
+```
 
 ## 4. Use Case Diagram (ฉบับส่ง · วาดเองใน draw.io)
 
