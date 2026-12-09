@@ -1,4 +1,3 @@
-<!-- ```mermaid
 flowchart LR
     W["ลูกจ้าง"]
     SV["หัวหน้าไซต์"]
@@ -47,9 +46,8 @@ flowchart LR
     %% ความสัมพันธ์กับ Actor ภายนอก (อยู่นอกกรอบระบบ)
     UC1 --- GPS
     UC2 --- GPS
-``` -->
 
-flowchart LR
+<!-- flowchart LR
   A1[ลูกจ้าง"]
   A2[หัวหน้าไซต์"]
   A3[ฝ่ายบุคคล"]
@@ -82,4 +80,4 @@ flowchart LR
   A3 --- UC9
 
   UC1 --- GPS
-  UC2 --- GPS
+  UC2 --- GPS -->
